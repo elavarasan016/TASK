@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Login Session Example</title>
+
+    <style>
+        body {
+            font-family: Arial;
+        }
+        #dashboard {
+            display: none;
+        }
+    </style>
+</head>
+<body>
+
+<!-- LOGIN SECTION -->
+<div id="login">
+    <h2>Login</h2>
+    <input type="text" id="username" placeholder="Enter Username">
+    <br><br>
+    <button onclick="login()">Login</button>
+</div>
+
+<!-- DASHBOARD SECTION -->
+<div id="dashboard">
+    <h2>Welcome, <span id="user"></span></h2>
+    <p>You are logged in.</p>
+    <button onclick="logout()">Logout</button>
+</div>
+
+<!-- Link external JavaScript file -->
+<script src="task3.js"></script>
+
+</body>
+</html>
+
